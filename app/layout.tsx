@@ -1,7 +1,7 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Moltbot Dashboard',
+  title: 'OpenClaw Dashboard',
   description: 'Model Status Dashboard',
 }
 

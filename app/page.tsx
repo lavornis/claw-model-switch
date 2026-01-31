@@ -252,7 +252,7 @@ export default function Home() {
               <div className="flex items-center gap-3">
                 <Sparkles className="w-8 h-8 text-blue-500" />
                 <div>
-                  <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Moltbot Dashboard</h1>
+                  <h1 className="text-2xl font-bold text-gray-900 dark:text-white">OpenClaw Dashboard</h1>
                 </div>
               </div>
 
