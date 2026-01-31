@@ -47,7 +47,7 @@
 **Geben Sie Ihrem Bot einfach diese GitHub-Adresse:**
 
 ```
-https://github.com/YOUR_USERNAME/claw-model-switch
+https://github.com/lavornis/claw-model-switch
 ```
 
 Der Bot erledigt den Rest automatisch!
@@ -56,7 +56,7 @@ Der Bot erledigt den Rest automatisch!
 
 ```bash
 # Repository klonen
-git clone https://github.com/YOUR_USERNAME/claw-model-switch.git
+git clone https://github.com/lavornis/claw-model-switch.git
 
 # In Ordner wechseln
 cd claw-model-switch
